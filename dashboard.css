@@ -1,0 +1,29 @@
+.container{
+    width:90%;
+    margin:40px auto;
+}
+
+.cards{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    width:260px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.card h3{
+    margin-bottom:20px;
+}
+
+.card h1{
+    color:#1976d2;
+    margin-bottom:20px;
+}

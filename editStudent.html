@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Student | SRP</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+
+<header>
+
+<h1>SRP</h1>
+
+<nav>
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="students.html">Students</a>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<h2>Edit Student</h2>
+
+<form id="editForm">
+
+<input type="text" id="full_name" required>
+
+<input type="email" id="email" required>
+
+<input type="text" id="phone" required>
+
+<select id="gender">
+
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+
+</select>
+
+<input type="text" id="course" required>
+
+<input type="number" id="year" required>
+
+<textarea id="address" rows="4"></textarea>
+
+<button type="submit">
+
+Update Student
+
+</button>
+
+</form>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/editStudent.js"></script>
+
+<footer>
+    <p>© 2026 Student Registration Portal</p>
+</footer>
+
+</body>
+</html>
